@@ -1,0 +1,6 @@
+{
+  "name": "Relayzo Task & Prompt",
+  "description": "A smart project and task manager optimized for mobile that turns quick, messy tasks into high-quality, production-ready prompts for AI coding agents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
